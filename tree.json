@@ -65890,6 +65890,19 @@
           "ref": "I617*f9805d9c-5875-4f25-a350-c536042d572b"
         }
       ]
+    },
+    {
+      "childRefs": [
+        {
+          "ref": "I619*e52514ed-3edd-4e63-bfd3-5a08aca31fa1"
+        }
+      ],
+      "husbandRefs": [
+        {
+          "ref": "I618*6997872d-c78e-455c-954d-42033beb1f2a"
+        }
+      ],
+      "id": "F242*c5f0b366-3f5b-43fb-aec0-3ac48af9a459"
     }
   ],
   "head": {
@@ -316349,10 +316362,34 @@
           "ref": "F27082078"
         }
       ],
+      "fams": [
+        {
+          "ref": "F242*c5f0b366-3f5b-43fb-aec0-3ac48af9a459"
+        }
+      ],
       "id": "I618*6997872d-c78e-455c-954d-42033beb1f2a",
       "names": [
         {
           "value": "(Tojok\u0027s brother) /Simalango/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "M"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F242*c5f0b366-3f5b-43fb-aec0-3ac48af9a459"
+        }
+      ],
+      "id": "I619*e52514ed-3edd-4e63-bfd3-5a08aca31fa1",
+      "names": [
+        {
+          "value": "(Tojok\u0027s brother\u0027s son) /Simalango/"
         }
       ],
       "eventsFacts": [
