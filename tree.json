@@ -31883,6 +31883,9 @@
               }
             ]
           }
+        },
+        {
+          "ref": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e"
         }
       ],
       "husbandRefs": [
@@ -124701,6 +124704,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -302302,15 +302310,15 @@
         }
       ],
       "id": "I8*2b363b62-1571-4fe8-902c-a599c12a7700",
+      "names": [
+        {
+          "value": "Shelly /Manullang/"
+        }
+      ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
-        }
-      ],
-      "names": [
-        {
-          "value": "Shelly /Manullang/"
         }
       ]
     },
@@ -316273,6 +316281,25 @@
           "date": "",
           "place": "",
           "tag": "BIRT"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F8483409"
+        }
+      ],
+      "id": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e",
+      "names": [
+        {
+          "value": "(Elvina\u0027s younger brother) /Situmorang/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "M"
         }
       ]
     }
