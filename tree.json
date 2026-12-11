@@ -23425,6 +23425,9 @@
               }
             ]
           }
+        },
+        {
+          "ref": "I618*6997872d-c78e-455c-954d-42033beb1f2a"
         }
       ],
       "husbandRefs": [
@@ -316337,6 +316340,25 @@
         {
           "tag": "SEX",
           "value": "F"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F27082078"
+        }
+      ],
+      "id": "I618*6997872d-c78e-455c-954d-42033beb1f2a",
+      "names": [
+        {
+          "value": "(Tojok\u0027s brother) /Simalango/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "M"
         }
       ]
     }
