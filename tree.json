@@ -65874,6 +65874,19 @@
           "ref": "I615*95cf73b3-95c9-43af-a7f5-24111b4adbd9"
         }
       ]
+    },
+    {
+      "husbandRefs": [
+        {
+          "ref": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e"
+        }
+      ],
+      "id": "F241*a84ced66-9b2b-4b7b-bba2-302dfc0f2e89",
+      "wifeRefs": [
+        {
+          "ref": "I617*f9805d9c-5875-4f25-a350-c536042d572b"
+        }
+      ]
     }
   ],
   "head": {
@@ -316290,6 +316303,11 @@
           "ref": "F8483409"
         }
       ],
+      "fams": [
+        {
+          "ref": "F241*a84ced66-9b2b-4b7b-bba2-302dfc0f2e89"
+        }
+      ],
       "id": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e",
       "names": [
         {
@@ -316300,6 +316318,25 @@
         {
           "tag": "SEX",
           "value": "M"
+        }
+      ]
+    },
+    {
+      "fams": [
+        {
+          "ref": "F241*a84ced66-9b2b-4b7b-bba2-302dfc0f2e89"
+        }
+      ],
+      "id": "I617*f9805d9c-5875-4f25-a350-c536042d572b",
+      "names": [
+        {
+          "value": "(Elvina\u0027s younger brother\u0027s wife) /Simalango/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "F"
         }
       ]
     }
