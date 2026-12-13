@@ -116734,7 +116734,6 @@
       "id": "I77238484",
       "names": [
         {
-          "givn": "Mitsu",
           "surn": "Tsuruhara",
           "value": "Mitsu /Tsuruhara/"
         }
@@ -116743,6 +116742,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
