@@ -180595,8 +180595,12 @@
       "names": [
         {
           "givn": "Kayo",
-          "surn": "Tsuruhara",
+          "surn": "",
           "value": "Kayo /Tsuruhara/"
+        },
+        {
+          "typeTag": "TYPE",
+          "value": "//"
         }
       ],
       "eventsFacts": [
