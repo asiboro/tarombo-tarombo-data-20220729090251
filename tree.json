@@ -23425,6 +23425,9 @@
               }
             ]
           }
+        },
+        {
+          "ref": "I618*6997872d-c78e-455c-954d-42033beb1f2a"
         }
       ],
       "husbandRefs": [
@@ -31883,6 +31886,9 @@
               }
             ]
           }
+        },
+        {
+          "ref": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e"
         }
       ],
       "husbandRefs": [
@@ -65858,6 +65864,58 @@
           "ref": "I614*e2182b5a-5fdf-4212-af31-77040b7e62cf"
         }
       ]
+    },
+    {
+      "husbandRefs": [
+        {
+          "ref": "I59470749"
+        }
+      ],
+      "id": "F240*a5401d63-6ea1-4b84-a6bb-5d96878e5a26",
+      "wifeRefs": [
+        {
+          "ref": "I615*95cf73b3-95c9-43af-a7f5-24111b4adbd9"
+        }
+      ]
+    },
+    {
+      "husbandRefs": [
+        {
+          "ref": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e"
+        }
+      ],
+      "id": "F241*a84ced66-9b2b-4b7b-bba2-302dfc0f2e89",
+      "wifeRefs": [
+        {
+          "ref": "I617*f9805d9c-5875-4f25-a350-c536042d572b"
+        }
+      ]
+    },
+    {
+      "childRefs": [
+        {
+          "ref": "I619*e52514ed-3edd-4e63-bfd3-5a08aca31fa1"
+        }
+      ],
+      "husbandRefs": [
+        {
+          "ref": "I618*6997872d-c78e-455c-954d-42033beb1f2a"
+        }
+      ],
+      "id": "F242*c5f0b366-3f5b-43fb-aec0-3ac48af9a459"
+    },
+    {
+      "childRefs": [
+        {
+          "ref": "I617*f9805d9c-5875-4f25-a350-c536042d572b"
+        }
+      ],
+      "husbandRefs": [
+        {
+          "ref": "I619*e52514ed-3edd-4e63-bfd3-5a08aca31fa1"
+        }
+      ],
+      "id": "F243*06a59bad-347e-4536-90cd-254b1076676a"
     }
   ],
   "head": {
@@ -94018,6 +94076,9 @@
           "givn": "Satoshi",
           "surn": "Tsuruhara",
           "value": "Satoshi /Tsuruhara/"
+        },
+        {
+          "value": "哲 /鶴原/"
         }
       ],
       "eventsFacts": [
@@ -124685,6 +124746,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -183636,6 +183702,11 @@
           "ref": "F14081212"
         }
       ],
+      "fams": [
+        {
+          "ref": "F240*a5401d63-6ea1-4b84-a6bb-5d96878e5a26"
+        }
+      ],
       "id": "I59470749",
       "names": [
         {
@@ -183651,6 +183722,7 @@
         },
         {
           "date": "Abt 1939",
+          "place": "",
           "tag": "BIRT"
         },
         {
@@ -245864,6 +245936,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -302279,6 +302356,12 @@
         {
           "value": "Shelly /Manullang/"
         }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "F"
+        }
       ]
     },
     {
@@ -316216,6 +316299,126 @@
         {
           "date": "5 DEC 1993",
           "tag": "BIRT"
+        }
+      ]
+    },
+    {
+      "fams": [
+        {
+          "ref": "F240*a5401d63-6ea1-4b84-a6bb-5d96878e5a26"
+        }
+      ],
+      "id": "I615*95cf73b3-95c9-43af-a7f5-24111b4adbd9",
+      "names": [
+        {
+          "value": "Yoko /Terada/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F8483409"
+        }
+      ],
+      "fams": [
+        {
+          "ref": "F241*a84ced66-9b2b-4b7b-bba2-302dfc0f2e89"
+        }
+      ],
+      "id": "I616*eb051939-fd29-4df2-b2d8-737850e2ea3e",
+      "names": [
+        {
+          "value": "(Elvina\u0027s younger brother) /Situmorang/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "M"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F243*06a59bad-347e-4536-90cd-254b1076676a"
+        }
+      ],
+      "fams": [
+        {
+          "ref": "F241*a84ced66-9b2b-4b7b-bba2-302dfc0f2e89"
+        }
+      ],
+      "id": "I617*f9805d9c-5875-4f25-a350-c536042d572b",
+      "names": [
+        {
+          "value": "(Elvina\u0027s younger brother\u0027s wife) /Simalango/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "F"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F27082078"
+        }
+      ],
+      "fams": [
+        {
+          "ref": "F242*c5f0b366-3f5b-43fb-aec0-3ac48af9a459"
+        }
+      ],
+      "id": "I618*6997872d-c78e-455c-954d-42033beb1f2a",
+      "names": [
+        {
+          "value": "(Tojok\u0027s brother) /Simalango/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "M"
+        }
+      ]
+    },
+    {
+      "famc": [
+        {
+          "ref": "F242*c5f0b366-3f5b-43fb-aec0-3ac48af9a459"
+        }
+      ],
+      "fams": [
+        {
+          "ref": "F243*06a59bad-347e-4536-90cd-254b1076676a"
+        }
+      ],
+      "id": "I619*e52514ed-3edd-4e63-bfd3-5a08aca31fa1",
+      "names": [
+        {
+          "value": "(Tojok\u0027s brother\u0027s son) /Simalango/"
+        }
+      ],
+      "eventsFacts": [
+        {
+          "tag": "SEX",
+          "value": "M"
         }
       ]
     }
