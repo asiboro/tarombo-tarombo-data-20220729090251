@@ -180596,7 +180596,11 @@
         {
           "givn": "",
           "surn": "",
+          "typeTag": "TYPE",
           "value": "Kayo /Tsuruhara/"
+        },
+        {
+          "value": "佳代 //"
         }
       ],
       "eventsFacts": [
