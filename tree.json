@@ -94073,7 +94073,8 @@
       "id": "I87726910",
       "names": [
         {
-          "romn": "Satoshi Tsuruhara",
+          "fone": "さとし /つるはら/",
+          "romn": "Satoshi /Tsuruhara/",
           "typeTag": "TYPE",
           "value": "哲 /鶴原/"
         }
@@ -180593,12 +180594,15 @@
       "id": "I55873878",
       "names": [
         {
-          "givn": "Kayo",
-          "surn": "Tsuruhara",
-          "value": "Kayo /Tsuruhara/"
+          "fone": "かよ /しぼろ/",
+          "romn": "Kayo /Siboro/",
+          "typeTag": "TYPE",
+          "value": "佳代 /シボロ/"
         },
         {
-          "value": "//"
+          "_type": "maiden",
+          "typeTag": "TYPE",
+          "value": "佳代 /鶴原/"
         }
       ],
       "eventsFacts": [
