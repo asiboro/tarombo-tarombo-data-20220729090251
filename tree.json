@@ -94073,11 +94073,8 @@
       "id": "I87726910",
       "names": [
         {
-          "givn": "Satoshi",
-          "surn": "Tsuruhara",
-          "value": "Satoshi /Tsuruhara/"
-        },
-        {
+          "romn": "Satoshi Tsuruhara",
+          "typeTag": "TYPE",
           "value": "哲 /鶴原/"
         }
       ],
@@ -121779,6 +121776,7 @@
         },
         {
           "date": "08 NOV 1967",
+          "place": "",
           "tag": "BIRT"
         },
         {
