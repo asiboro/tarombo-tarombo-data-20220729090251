@@ -185735,7 +185735,6 @@
       "names": [
         {
           "givn": "Takashi",
-          "surn": "Tsuruhara",
           "value": "Takashi /Tsuruhara/"
         }
       ],
@@ -185743,6 +185742,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
