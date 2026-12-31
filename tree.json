@@ -221176,7 +221176,6 @@
       "names": [
         {
           "givn": "Keiko",
-          "surn": "(Maiden name)",
           "value": "Keiko /(Maiden name)/"
         }
       ],
@@ -221184,6 +221183,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
