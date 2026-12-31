@@ -132383,7 +132383,6 @@
       "names": [
         {
           "givn": "Terumi",
-          "surn": "Takayama",
           "value": "Terumi /Takayama/"
         }
       ],
@@ -132391,6 +132390,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
