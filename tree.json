@@ -209316,7 +209316,6 @@
       "names": [
         {
           "givn": "Yasutaka",
-          "surn": "Ando",
           "value": "Yasutaka /Ando/"
         }
       ],
@@ -209324,6 +209323,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
