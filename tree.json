@@ -287657,7 +287657,6 @@
       "names": [
         {
           "givn": "Mitsue",
-          "surn": "Ando",
           "value": "Mitsue /Ando/"
         }
       ],
@@ -287665,6 +287664,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
