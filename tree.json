@@ -116734,15 +116734,20 @@
       "id": "I77238484",
       "names": [
         {
-          "givn": "Mitsu",
-          "surn": "Tsuruhara",
-          "value": "Mitsu /Tsuruhara/"
+          "fone": "みつ /つるはら/",
+          "romn": "Mitsu /Tsuruhara/",
+          "value": "ミツ /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -121765,9 +121770,9 @@
       "id": "I35403426",
       "names": [
         {
-          "givn": "Tetsuhide",
-          "surn": "Tsuruhara",
-          "value": "Tetsuhide /Tsuruhara/"
+          "fone": "てつひで /つるはら/",
+          "romn": "Tetsuhide /Tsuruhara/",
+          "value": "哲英 /鶴原/"
         }
       ],
       "eventsFacts": [
@@ -127957,9 +127962,9 @@
       "id": "I18211264",
       "names": [
         {
-          "givn": "Rika Roulina",
-          "surn": "Siboro",
-          "value": "Rika Roulina /Siboro/"
+          "fone": "りかろうりな /しぼろ/",
+          "romn": "Rika Roulina /Siboro/",
+          "value": "理佳ロウリナ /シボロ/"
         }
       ],
       "eventsFacts": [
@@ -141070,9 +141075,14 @@
       "id": "I39699644",
       "names": [
         {
-          "givn": "Chiemi",
-          "surn": "Tsuruhara",
-          "value": "Chiemi /Tsuruhara/"
+          "fone": "ちえみ /みねふじ/",
+          "romn": "Chiemi /Minefuji/",
+          "value": "チエミ /峰藤/"
+        },
+        {
+          "fone": "ちえみ /つるはら/",
+          "romn": "Chiemi /Tsuruhara/",
+          "value": "チエミ /鶴原/"
         }
       ],
       "eventsFacts": [
@@ -141081,8 +141091,9 @@
           "value": "F"
         },
         {
-          "date": "13 AUG 2021",
-          "tag": "DEAT"
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -146954,14 +146965,20 @@
       "id": "I57082891",
       "names": [
         {
-          "surn": "Sadafuku\u0027s wife",
-          "value": "/Sadafuku\u0027s wife/"
+          "fone": "(Sadafuku\u0027s wife) /さだふく/",
+          "romn": "(Sadafuku\u0027s wife) /Sadafuku/",
+          "value": "(Sadafuku\u0027s wife) /定福/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -146993,15 +147010,20 @@
       "id": "I76989031",
       "names": [
         {
-          "givn": "(Chiemi’s husband)",
-          "surn": "Minefuji",
-          "value": "(Chiemi’s husband) /Minefuji/"
+          "fone": "(Chiemi’s husband) /みねふじ/",
+          "romn": "(Chiemi’s husband) /Minefuji/",
+          "value": "(Chiemi’s husband) /峰藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -150986,15 +151008,20 @@
       "id": "I84084958",
       "names": [
         {
-          "givn": "Dozo",
-          "surn": "Tsuruhara",
-          "value": "Dozo /Tsuruhara/"
+          "fone": "どうぞう /つるはら/",
+          "romn": "Dozo /Tsuruhara/",
+          "value": "道蔵 /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -173071,15 +173098,20 @@
       "id": "I21130652",
       "names": [
         {
-          "givn": "Tatsumi",
-          "surn": "Tsuruhara",
-          "value": "Tatsumi /Tsuruhara/"
+          "fone": "たつみ /つるはら/",
+          "romn": "Tatsumi /Tsuruhara/",
+          "value": "たつみ /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -178363,15 +178395,20 @@
       "id": "I22182832",
       "names": [
         {
-          "givn": "Tamami",
-          "surn": "Ando",
-          "value": "Tamami /Ando/"
+          "fone": "たまみ /あんどう/",
+          "romn": "Tamami /Ando/",
+          "value": "たまみ /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -185702,15 +185739,20 @@
       "id": "I89913212",
       "names": [
         {
-          "givn": "Takashi",
-          "surn": "Tsuruhara",
-          "value": "Takashi /Tsuruhara/"
+          "fone": "たかし /つるはら/",
+          "romn": "Takashi /Tsuruhara/",
+          "value": "隆司 /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -186953,15 +186995,20 @@
       "id": "I57846136",
       "names": [
         {
-          "givn": "Katsumi",
-          "surn": "Tsuruhara",
-          "value": "Katsumi /Tsuruhara/"
+          "fone": "かつみ /つるはら/",
+          "romn": "Katsumi /Tsuruhara/",
+          "value": "かつみ /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -209300,15 +209347,20 @@
       "id": "I66097384",
       "names": [
         {
-          "givn": "Yasutaka",
-          "surn": "Ando",
-          "value": "Yasutaka /Ando/"
+          "fone": "やすたか /あんどう/",
+          "romn": "Yasutaka /Ando/",
+          "value": "泰貴 /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -209683,15 +209735,27 @@
       "id": "I21848580",
       "names": [
         {
-          "givn": "Tsuruhara",
-          "surn": "Kikuko",
-          "value": "Tsuruhara /Kikuko/"
+          "fone": "きくこ /あんどう/",
+          "romn": "Kikuko /Ando/",
+          "value": "安藤 /キクコ/"
+        },
+        {
+          "_type": "maiden",
+          "fone": "きくこ /つるはら/",
+          "romn": "Kikuko /Tsuruhara/",
+          "typeTag": "TYPE",
+          "value": "キクコ /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -214375,9 +214439,9 @@
       "id": "I15640510",
       "names": [
         {
-          "givn": "Kinuko",
-          "surn": "Terada",
-          "value": "Kinuko /Terada/"
+          "fone": "きぬこ /てらだ/",
+          "romn": "Kinuko /Terada/",
+          "value": "キヌ子 /寺田/"
         }
       ],
       "eventsFacts": [
@@ -221143,15 +221207,27 @@
       "id": "I5930715",
       "names": [
         {
-          "givn": "Keiko",
-          "surn": "(Maiden name)",
-          "value": "Keiko /(Maiden name)/"
+          "fone": "けいこ /あんどう/",
+          "romn": "Keiko /Ando/",
+          "value": "けいこ /安藤/"
+        },
+        {
+          "_type": "maiden",
+          "fone": "けいこ /(未知)/",
+          "romn": "Keiko /(Unknown)/",
+          "typeTag": "TYPE",
+          "value": "けいこ /(未知)/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -241000,9 +241076,9 @@
       "id": "I52606728",
       "names": [
         {
-          "givn": "Kana Somoru Riana",
-          "surn": "Siboro",
-          "value": "Kana Somoru Riana /Siboro/"
+          "fone": "かなそもるりあな /しぼろ/",
+          "romn": "Kana Somoru Riana /Siboro/",
+          "value": "佳菜ソモルリアナ /シボロ/"
         }
       ],
       "eventsFacts": [
@@ -262488,9 +262564,16 @@
       "id": "I7502003",
       "names": [
         {
-          "givn": "Tsuruhara",
-          "surn": "Fukimi",
-          "value": "Tsuruhara /Fukimi/"
+          "fone": "ふきみ /たかやま/",
+          "romn": "Fukimi /Takayama/",
+          "value": "フキミ /高山/"
+        },
+        {
+          "_type": "maiden",
+          "fone": "ふきみ /つるはら/",
+          "romn": "Fukimi /Tsuruhara/",
+          "typeTag": "TYPE",
+          "value": "フキミ /鶴原/"
         }
       ],
       "eventsFacts": [
@@ -262500,6 +262583,7 @@
         },
         {
           "date": "Abt 1928",
+          "place": "",
           "tag": "BIRT"
         }
       ],
@@ -277832,9 +277916,9 @@
       "id": "I9242737",
       "names": [
         {
-          "givn": "Teriyuki",
-          "surn": "Takayama",
-          "value": "Teriyuki /Takayama/"
+          "fone": "てりゆき /たかやま/",
+          "romn": "Teriyuki /Takayama/",
+          "value": "照貴 /高山/"
         }
       ],
       "eventsFacts": [
@@ -277843,8 +277927,9 @@
           "value": "M"
         },
         {
-          "date": "1983",
-          "tag": "DEAT"
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -282907,15 +282992,20 @@
       "id": "I36024936",
       "names": [
         {
-          "givn": "Sadafuku",
-          "surn": "Tsuruhara",
-          "value": "Sadafuku /Tsuruhara/"
+          "fone": "さだふく /つるはら/",
+          "romn": "Sadafuku /Tsuruhara/",
+          "value": "定福 /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -287634,15 +287724,27 @@
       "id": "I48567744",
       "names": [
         {
-          "givn": "Mitsue",
-          "surn": "Ando",
-          "value": "Mitsue /Ando/"
+          "fone": "みつえ /もり/",
+          "romn": "Mitsue /Mori/",
+          "value": "ミツエ /森/"
+        },
+        {
+          "_type": "maiden",
+          "fone": "みつえ /あんどう/",
+          "romn": "Mitsue /Ando/",
+          "typeTag": "TYPE",
+          "value": "ミツエ /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -290865,15 +290967,20 @@
       "id": "I67164068",
       "names": [
         {
-          "givn": "Mamoru",
-          "surn": "Ando",
-          "value": "Mamoru /Ando/"
+          "fone": "まもる /あんどう/",
+          "romn": "Mamoru /Ando/",
+          "value": "守 /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
