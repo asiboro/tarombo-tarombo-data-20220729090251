@@ -277917,7 +277917,6 @@
       "names": [
         {
           "givn": "Teriyuki",
-          "surn": "Takayama",
           "value": "Teriyuki /Takayama/"
         }
       ],
@@ -277929,6 +277928,11 @@
         {
           "date": "1983",
           "tag": "DEAT"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
