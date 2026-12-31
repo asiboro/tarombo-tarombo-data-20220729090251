@@ -262565,7 +262565,6 @@
       "names": [
         {
           "givn": "Tsuruhara",
-          "surn": "Fukimi",
           "value": "Tsuruhara /Fukimi/"
         }
       ],
@@ -262576,6 +262575,7 @@
         },
         {
           "date": "Abt 1928",
+          "place": "",
           "tag": "BIRT"
         }
       ],
