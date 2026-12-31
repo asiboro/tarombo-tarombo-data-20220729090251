@@ -150992,7 +150992,6 @@
       "names": [
         {
           "givn": "Dozo",
-          "surn": "Tsuruhara",
           "value": "Dozo /Tsuruhara/"
         }
       ],
@@ -151000,6 +150999,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
