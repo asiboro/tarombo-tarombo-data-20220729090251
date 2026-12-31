@@ -97552,7 +97552,6 @@
       "names": [
         {
           "givn": "(5th child)",
-          "surn": "Ando",
           "value": "(5th child) /Ando/"
         }
       ],
@@ -97560,6 +97559,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
