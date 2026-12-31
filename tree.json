@@ -184882,7 +184882,6 @@
       "id": "I44137601",
       "names": [
         {
-          "givn": "(Tomaru\u0027s child)",
           "surn": "Hiroto",
           "value": "(Tomaru\u0027s child) /Hiroto/"
         }
@@ -184891,6 +184890,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
