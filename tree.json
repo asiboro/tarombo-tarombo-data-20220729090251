@@ -194870,7 +194870,6 @@
       "names": [
         {
           "givn": "Keiko",
-          "surn": "Tsuruhara",
           "value": "Keiko /Tsuruhara/"
         }
       ],
@@ -194878,6 +194877,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
