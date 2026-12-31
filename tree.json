@@ -141075,8 +141075,6 @@
       "id": "I39699644",
       "names": [
         {
-          "givn": "Chiemi",
-          "surn": "Tsuruhara",
           "value": "Chiemi /Tsuruhara/"
         }
       ],
@@ -141088,6 +141086,11 @@
         {
           "date": "13 AUG 2021",
           "tag": "DEAT"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
