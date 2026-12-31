@@ -279123,7 +279123,6 @@
       "names": [
         {
           "givn": "Ito",
-          "surn": "Terada",
           "value": "Ito /Terada/"
         }
       ],
@@ -279131,6 +279130,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
