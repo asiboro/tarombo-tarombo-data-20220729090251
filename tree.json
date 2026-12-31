@@ -176062,7 +176062,6 @@
       "names": [
         {
           "givn": "(3rd child)",
-          "surn": "Ando",
           "value": "(3rd child) /Ando/"
         }
       ],
@@ -176070,6 +176069,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
