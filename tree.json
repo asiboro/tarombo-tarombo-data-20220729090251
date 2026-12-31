@@ -204418,7 +204418,6 @@
       "names": [
         {
           "givn": "(4th child)",
-          "surn": "Ando",
           "value": "(4th child) /Ando/"
         }
       ],
@@ -204426,6 +204425,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
