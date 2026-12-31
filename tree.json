@@ -177644,7 +177644,6 @@
       "names": [
         {
           "givn": "Chiemi",
-          "surn": "Takayama",
           "value": "Chiemi /Takayama/"
         }
       ],
@@ -177652,6 +177651,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
