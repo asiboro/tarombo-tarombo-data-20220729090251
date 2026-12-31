@@ -209694,7 +209694,6 @@
       "names": [
         {
           "givn": "Tsuruhara",
-          "surn": "Kikuko",
           "value": "Tsuruhara /Kikuko/"
         }
       ],
@@ -209702,6 +209701,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
