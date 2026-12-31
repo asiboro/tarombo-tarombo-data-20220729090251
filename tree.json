@@ -173099,7 +173099,6 @@
       "names": [
         {
           "givn": "Tatsumi",
-          "surn": "Tsuruhara",
           "value": "Tatsumi /Tsuruhara/"
         }
       ],
@@ -173107,6 +173106,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
