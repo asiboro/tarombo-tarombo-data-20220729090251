@@ -146965,14 +146965,18 @@
       "id": "I57082891",
       "names": [
         {
-          "surn": "Sadafuku\u0027s wife",
-          "value": "/Sadafuku\u0027s wife/"
+          "value": " /定福/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
