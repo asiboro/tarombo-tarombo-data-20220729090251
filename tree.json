@@ -178374,7 +178374,6 @@
       "names": [
         {
           "givn": "Tamami",
-          "surn": "Ando",
           "value": "Tamami /Ando/"
         }
       ],
@@ -178382,6 +178381,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
