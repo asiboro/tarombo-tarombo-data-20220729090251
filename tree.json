@@ -150257,7 +150257,6 @@
       "names": [
         {
           "givn": "(Kinuko\u0027s father)",
-          "surn": "Terada",
           "value": "(Kinuko\u0027s father) /Terada/"
         }
       ],
@@ -150265,6 +150264,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
