@@ -290888,7 +290888,6 @@
       "names": [
         {
           "givn": "Mamoru",
-          "surn": "Ando",
           "value": "Mamoru /Ando/"
         }
       ],
@@ -290896,6 +290895,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
