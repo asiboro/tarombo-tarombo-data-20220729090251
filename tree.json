@@ -186985,7 +186985,6 @@
       "id": "I57846136",
       "names": [
         {
-          "givn": "Katsumi",
           "surn": "Tsuruhara",
           "value": "Katsumi /Tsuruhara/"
         }
@@ -186994,6 +186993,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
