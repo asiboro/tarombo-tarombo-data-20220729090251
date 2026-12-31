@@ -147005,7 +147005,6 @@
       "names": [
         {
           "givn": "(Chiemi’s husband)",
-          "surn": "Minefuji",
           "value": "(Chiemi’s husband) /Minefuji/"
         }
       ],
@@ -147013,6 +147012,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
