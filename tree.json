@@ -282963,7 +282963,6 @@
       "names": [
         {
           "givn": "Sadafuku",
-          "surn": "Tsuruhara",
           "value": "Sadafuku /Tsuruhara/"
         }
       ],
@@ -282971,6 +282970,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
