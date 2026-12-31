@@ -197832,7 +197832,6 @@
       "names": [
         {
           "givn": "Michiyo",
-          "surn": "Takayama",
           "value": "Michiyo /Takayama/"
         }
       ],
@@ -197840,6 +197839,11 @@
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
