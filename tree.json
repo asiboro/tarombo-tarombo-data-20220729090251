@@ -194876,6 +194876,7 @@
         {
           "_type": "maiden",
           "fone": "けいこ /つるはら/",
+          "romn": "Keiko /Tsuruhara/",
           "typeTag": "TYPE",
           "value": "佳子 /鶴原/"
         }
@@ -263368,7 +263369,6 @@
       "names": [
         {
           "givn": "Tomaru",
-          "surn": "Hiroto",
           "value": "Tomaru /Hiroto/"
         }
       ],
@@ -263376,6 +263376,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
