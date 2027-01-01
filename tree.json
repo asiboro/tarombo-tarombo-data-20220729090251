@@ -185882,7 +185882,6 @@
       "names": [
         {
           "givn": "Steven",
-          "surn": "Prentice",
           "value": "Steven /Prentice/"
         }
       ],
@@ -185890,6 +185889,11 @@
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
