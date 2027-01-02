@@ -97551,15 +97551,20 @@
       "id": "I78289760",
       "names": [
         {
-          "givn": "(5th child)",
-          "surn": "Ando",
-          "value": "(5th child) /Ando/"
+          "fone": "(5th child) /あんどう/",
+          "romn": "(5th child) /Ando/",
+          "value": "(5th child) /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -132382,15 +132387,25 @@
       "id": "I91000232",
       "names": [
         {
-          "givn": "Terumi",
-          "surn": "Takayama",
-          "value": "Terumi /Takayama/"
+          "fone": "てるみ /たかやま/",
+          "romn": "Terumi /Takayama/",
+          "value": "照美 /高山/"
+        },
+        {
+          "_type": "aka",
+          "typeTag": "TYPE",
+          "value": "てんねえ //"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -150256,15 +150271,20 @@
       "id": "I85111639",
       "names": [
         {
-          "givn": "(Kinuko\u0027s father)",
-          "surn": "Terada",
-          "value": "(Kinuko\u0027s father) /Terada/"
+          "fone": "(Kinuko\u0027s father) /てらだ/",
+          "romn": "(Kinuko\u0027s father) /Terada/",
+          "value": "(Kinuko\u0027s father) /寺田/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -176041,15 +176061,20 @@
       "id": "I7375054",
       "names": [
         {
-          "givn": "(3rd child)",
-          "surn": "Ando",
-          "value": "(3rd child) /Ando/"
+          "fone": "(3rd child) /あんどう/",
+          "romn": "(3rd child) /Ando/",
+          "value": "(3rd child) /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -177638,15 +177663,20 @@
       "id": "I21095960",
       "names": [
         {
-          "givn": "Chiemi",
-          "surn": "Takayama",
-          "value": "Chiemi /Takayama/"
+          "fone": "ちえみ /たかやま/",
+          "romn": "Chiemi /Takayama/",
+          "value": "ちえみ /高山/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -183749,9 +183779,9 @@
       "id": "I59470749",
       "names": [
         {
-          "givn": "Akira",
-          "surn": "Terada",
-          "value": "Akira /Terada/"
+          "fone": "あきら /てらだ/",
+          "romn": "Akira /Terada/",
+          "value": "あきら /寺田/"
         }
       ],
       "eventsFacts": [
@@ -184852,15 +184882,20 @@
       "id": "I44137601",
       "names": [
         {
-          "givn": "(Tomaru\u0027s child)",
-          "surn": "Hiroto",
-          "value": "(Tomaru\u0027s child) /Hiroto/"
+          "fone": "(Tomaru\u0027s child) /ひろと/",
+          "romn": "(Tomaru\u0027s child) /Hiroto/",
+          "value": "(Tomaru\u0027s child) /広戸/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -185846,15 +185881,18 @@
       "id": "I64423900",
       "names": [
         {
-          "givn": "Steven",
-          "surn": "Prentice",
-          "value": "Steven /Prentice/"
+          "value": "Stephen /Prentice/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -194839,15 +194877,27 @@
       "id": "I43208946",
       "names": [
         {
-          "givn": "Keiko",
-          "surn": "Tsuruhara",
-          "value": "Keiko /Tsuruhara/"
+          "fone": "けいこ /ひろと/",
+          "romn": "Keiko /Hiroto/",
+          "value": "佳子 /広戸/"
+        },
+        {
+          "_type": "maiden",
+          "fone": "けいこ /つるはら/",
+          "romn": "Keiko /Tsuruhara/",
+          "typeTag": "TYPE",
+          "value": "佳子 /鶴原/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -197821,15 +197871,20 @@
       "id": "I7290384",
       "names": [
         {
-          "givn": "Michiyo",
-          "surn": "Takayama",
-          "value": "Michiyo /Takayama/"
+          "fone": "みちよ /たかやま/",
+          "romn": "Michiyo /Takayama/",
+          "value": "みちよ /高山/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -204392,15 +204447,20 @@
       "id": "I24002920",
       "names": [
         {
-          "givn": "(4th child)",
-          "surn": "Ando",
-          "value": "(4th child) /Ando/"
+          "fone": "(4th child) /あんどう/",
+          "romn": "(4th child) /Ando/",
+          "value": "(4th child) /安藤/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -209737,7 +209797,7 @@
         {
           "fone": "きくこ /あんどう/",
           "romn": "Kikuko /Ando/",
-          "value": "安藤 /キクコ/"
+          "value": "キクコ /安藤/"
         },
         {
           "_type": "maiden",
@@ -257201,15 +257261,20 @@
       "id": "I89228704",
       "names": [
         {
-          "givn": "(Tomaru\u0027s child)",
-          "surn": "Hiroto",
-          "value": "(Tomaru\u0027s child) /Hiroto/"
+          "fone": "(Tomaru\u0027s child) /ひろと/",
+          "romn": "(Tomaru\u0027s child) /Hiroto/",
+          "value": "(Tomaru\u0027s child) /広戸/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "noteRefs": [
@@ -263316,15 +263381,20 @@
       "id": "I44650730",
       "names": [
         {
-          "givn": "Tomaru",
-          "surn": "Hiroto",
-          "value": "Tomaru /Hiroto/"
+          "fone": "とまる /ひろと/",
+          "romn": "Tomaru /Hiroto/",
+          "value": "泊 /広戸/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "M"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
@@ -277919,6 +277989,11 @@
           "fone": "てりゆき /たかやま/",
           "romn": "Teriyuki /Takayama/",
           "value": "照貴 /高山/"
+        },
+        {
+          "_type": "birth",
+          "typeTag": "TYPE",
+          "value": " /高/"
         }
       ],
       "eventsFacts": [
@@ -279117,15 +279192,20 @@
       "id": "I73119793",
       "names": [
         {
-          "givn": "Ito",
-          "surn": "Terada",
-          "value": "Ito /Terada/"
+          "fone": "いと /てらだ/",
+          "romn": "Ito /Terada/",
+          "value": "イト / 寺田/"
         }
       ],
       "eventsFacts": [
         {
           "tag": "SEX",
           "value": "F"
+        },
+        {
+          "date": "",
+          "place": "",
+          "tag": "BIRT"
         }
       ],
       "extensions": {
